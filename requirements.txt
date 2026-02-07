@@ -1,0 +1,13 @@
+# Streamlit
+streamlit>=1.31.0
+
+# HTTP Requests
+requests>=2.31.0
+httpx>=0.26.0
+
+# Data visualization
+plotly>=5.18.0
+pandas>=2.2.0
+
+# UI Components
+streamlit-option-menu>=0.3.6
